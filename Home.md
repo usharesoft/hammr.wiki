@@ -1,3 +1,5 @@
+## Introduction
+
 **What is Hammr?**
 
 Hammr is an open source tool for creating machine images for different environments from a single configuration file, or migrating live systems from one environment to another. Hammr is a lightweight client-side tool based on Python, and can be installed on all major operating systems.
@@ -7,3 +9,7 @@ A machine image contains a set of operating system packages and other 3rd party 
 Hammr can be used as part of your “DevOps tool chain” and in conjunction with other tools such as Jenkins, Chef, Puppet and SaltStack, allowing you to easily build your machine images and maintain your live running instances.  Hammr also has migration capabilities, allowing you to scan a live system, generate a machine image for a different environment as well as export it back to a configuration file for sharing.
 
 Hammr provides a local interface with a UForge Server. The UForge Server can be an on-premise installation or in SaaS. If you don’t have a UForge Server, then you can get a free online account here.
+
+## Build Hammr
+
+## Contribute to Hammr
