@@ -1,6 +1,6 @@
 - [Introduction](Introduction)
-- [Build](How to build Hammr)
-- [Contribution](How to contribute to Hammr)
+- [Build](Build)
+- [Contribute](Contribute)
 
 ## [Introduction](Introduction)
 
@@ -14,6 +14,7 @@ Hammr can be used as part of your “DevOps tool chain” and in conjunction wit
 
 Hammr provides a local interface with a UForge Server. The UForge Server can be an on-premise installation or in SaaS. If you don’t have a UForge Server, then you can get a free online account here.
 
-## [Build](How to build Hammr)
 
-## [Contribution](How to contribute to Hammr)
+## [Build](Build)
+
+## [Contribute](Contribute)
