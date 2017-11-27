@@ -1,4 +1,6 @@
-## Introduction
+- [Introduction](Introduction)
+
+## [Introduction]Introduction
 
 **What is Hammr?**
 
