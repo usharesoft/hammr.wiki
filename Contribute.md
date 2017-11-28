@@ -4,9 +4,10 @@ If you want to contribute to Hammr, you can make code review for opened pull req
 You can also open issues if you have an idea for improvment, or help improving the code coverage, by writing unit tests or integration tests.
 
 ### [Unit-tests](Contribute)
+In hammr home directory, run the following command:
 
+`python -m unittest discover`
 
-### [Integration-tests](Contribute)
 ### [Code-style](Contribute)
 ### [Documentation](Contribute)
 ### [Pull-Request](Contribute)
