@@ -1,6 +1,5 @@
 - [Introduction](Introduction)
 - [Install](https://github.com/usharesoft/hammr/blob/master/README.md)
-- [Build](Build)
 - [Contribute](Contribute)
   - [Unit-tests](Contribute)
   - [Integration-tests](Contribute)
