@@ -21,5 +21,6 @@ When you update code that changes the user interface, you need to update the doc
 
 `open documentation/en/build/html/index.html`
 
+### [Pull-Requests](Contribute)
 
-### [Pull-Request](Contribute)
+If you have made changes in Hammr code, you can propose you changes in a Pull Request. In order for you Pull Request to be treated, please use an explicit title and description.
