@@ -2,7 +2,6 @@
 - [Install](https://github.com/usharesoft/hammr/blob/master/README.md)
 - [Contribute](Contribute)
   - [Unit-tests](Contribute)
-  - [Integration-tests](Contribute)
   - [Code-style](Contribute)
   - [Documentation](Contribute)
   - [Pull-Requests](Contribute)
