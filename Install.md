@@ -1,1 +1,1 @@
-## [Install](Install)
+## [Install](https://github.com/usharesoft/hammr/blob/master/README.md)
