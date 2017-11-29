@@ -1,5 +1,5 @@
 ## [Contribute](Contribute)
-If you want to contribute to Hammr, you can make code review for opened pull requests, fix logged issues or propose new features in a dedicated pull request. If you encounter issues or bug using Hammr, you can log them. 
+If you want to contribute to Hammr, you can review code for opened pull requests, fix logged issues or propose new features in a dedicated pull request. If you encounter issues or bugs using Hammr, you can log them. 
 
 You can also open issues if you have an idea for improvement, or help improving the code coverage, by writing unit tests or integration tests.
 
@@ -23,6 +23,6 @@ When you update code that changes the user interface, you need to update the doc
 
 ### [Pull-Requests](Contribute)
 
-If you have made changes in Hammr code, you can propose you changes in a pull request. In order for you pull request to be treated, please use an explicit title and description.
+If you have made changes in Hammr code, you can propose your changes in a pull request. In order to be treated, please use an explicit title and description for your pull request.
 
 Before being ready for merge, your pull request needs to be reviewed by at least two reviewers. Official contributors will also give a milestone to the pull request (please see [Releases](Releases) section for more information about this process).
