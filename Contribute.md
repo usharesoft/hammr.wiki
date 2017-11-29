@@ -24,4 +24,5 @@ When you update code that changes the user interface, you need to update the doc
 ### [Pull-Requests](Contribute)
 
 If you have made changes in Hammr code, you can propose you changes in a pull request. In order for you pull request to be treated, please use an explicit title and description.
-When you open your pull request, you can select a milestone that indicates in which release of hammr the pull request will be merged.
+
+When you open your pull request, you can select a **milestone** that indicates in which release of hammr the pull request will be merged.
