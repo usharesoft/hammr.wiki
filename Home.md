@@ -5,3 +5,4 @@
   - [Code-style](Contribute)
   - [Documentation](Contribute)
   - [Pull-Requests](Contribute)
+- [Releases](Releases)
