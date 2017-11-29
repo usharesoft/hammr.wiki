@@ -23,6 +23,6 @@ When you update code that changes the user interface, you need to update the doc
 
 ### [Pull-Requests](Contribute)
 
-If you have made changes in Hammr code, you can propose your changes in a pull request. In order to be treated, please use an explicit title and description for your pull request.
+If you want to make changes in Hammr code, you need to fork the project. Then you can propose your changes in a pull request. In order to be treated, please use an explicit title and description for your pull request.
 
 Before being ready for merge, your pull request needs to be reviewed by at least two reviewers. Official contributors will also give a milestone to the pull request (please see [Releases](Releases) section for more information about this process).
