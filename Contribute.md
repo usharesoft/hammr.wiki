@@ -27,4 +27,4 @@ If you want to make changes in Hammr code, you need to fork the project. Then yo
 
 Before being ready for merge, your pull request needs to be reviewed by at least two reviewers. Official contributors will also give a milestone to the pull request (please see [Releases](Releases) section for more information about this process).
 
-Hammr project uses Travis CI to run unit tests automatically for each commit. Your pull request need to be validated by Travis CI build before being ready to merge.
+Hammr project uses Travis CI to run unit tests automatically for each commit. Your pull request needs to be validated by Travis CI build before being ready to merge.
