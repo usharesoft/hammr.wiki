@@ -9,6 +9,12 @@ In hammr home directory, run the following command:
 `python -m unittest discover`
 
 ### [Code-style](Contribute)
+The coding style is based on [PEP8](https://www.python.org/dev/peps/pep-0008/).
+The following exceptions or clarifications apply :
+* Maximum line length is increased to 120 characters
+* wildcards imports are OK for the pyxb-generated classes imported from uforge-python-sdk
+* preferred string quote style is "double quotes"
+* it's acceptable not to have docstrings for functions or methods
 
 ### [Documentation](Contribute)
 When you update code that changes the user interface, you need to update the documentation to describe the changes. Hammr documentation is inside Hammr project. To build the documentation, use the following commands:
