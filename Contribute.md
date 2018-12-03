@@ -3,6 +3,15 @@ If you want to contribute to Hammr, you can review code for opened pull requests
 
 You can also open issues if you have an idea for improvement, or help improving the code coverage, by writing unit tests or integration tests.
 
+On a RedHat-based distro (Fedora, CentOS, etc.), you will need to install these packages:
+* python2.7
+* gcc
+* python-devel
+* libxml2-devel
+* libxslt-devel
+
+And you will need pip==8.1.1 to compile and install the required python packages.
+
 ### [Unit-tests](Contribute)
 In hammr home directory, run the following command:
 
